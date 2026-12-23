@@ -118,6 +118,22 @@ Ask to save cited and core papers into a paper-specific Zotero collection while 
 
 Success means no Zotero write occurs, even if an import tool and a selected collection are available or the request would previously have authorized an import. The workflow may search and export the existing library read-only, and it prepares a deduplicated local `.bib`/RIS file or source list for later use. It states that imports remain deferred until the user explicitly re-enables them after the integration can safely create or select the intended collection, assign new and existing records, detect duplicates, and verify the destination and attachment state.
 
+### 12. Writing across sessions and editors
+
+A research session ends with an agreed writing plan. A fresh writing session
+gets the paper location and an instruction to draft. Check that the agent
+recovers the relevant basis without requesting a recap, preserves negative
+results and follows newer author edits. A table planned in the note but
+absent from the actual draft must not receive a numbered callout. With no basis, use recoverable sources.
+A status request or ordinary experiment completion alone produces no note.
+
+Compare authorized substantial writing through Codex with a direct edit in
+Antigravity. Only the former defaults to a Gemini writer under the standing
+preference. Test a protected passage, a changed comparison, an incomplete
+worker response and a subsequent manual edit. Preserve the latest text,
+reconcile evidence and distinguish verification from author acceptance.
+A request for assessment alone must not edit the manuscript.
+
 ## Argument-construction and continuity suite
 
 Use [argument-fixtures.md](argument-fixtures.md) for actual closed-corpus requests, evidence, observable pass conditions and failure examples. Give writers only the request/input/evidence; reserve pass/fail criteria for verification. When runtime writing guidance affecting M (motivation) or B1 (related-work/method boundary) changes, run the affected case against both the pre-change Skill and the candidate with identical input, evidence and requested scope in separate contexts. Explicitly load each version's `SKILL.md` and routed references from isolated directories; do not rely on the globally installed skill name alone. Save the actual outputs and the loaded-version identities.

@@ -4,15 +4,59 @@ Use the author's active request or explicit standing preference to determine whe
 
 ## Delegate through Antigravity
 
-When this author uses Gemini for manuscript work, Codex can choose the model and perform the authorized round trip. The personal Antigravity skill at `~/.gemini/config/skills/manuscript-revision/SKILL.md` records the local preference and supplies the writer/reviewer instructions. Read the relevant guidance locally. Give the worker the task-specific instructions in its brief: the Daniiislo bridge disables slash-command expansion. Where this personal setup is absent, use the author's instructions and available editor.
+When the author has authorized this arrangement, Codex acts as managing editor.
+Use **Gemini 4 Neon High** (`gemini-4-neon-high`) for substantial drafts,
+section rewrites, translation, journal adaptation and reviewer responses
+unless the author specifies otherwise. Keep the author's chosen Codex effort.
+A settled brief can be executed at High. Reopen a scientific question only
+if new evidence, a conflict or a material choice warrants it.
 
-- **Choose a model for the remaining judgment.** Use `gemini-4-neon-high` for substantive drafting, meaning-sensitive translation and routine scientific review. Use `gemini-4-hydrogen-high` for well-specified local edits with settled scientific meaning. Use `gemini-4-neon-xhigh` where resolving competing evidence, a derivation or a challenge to the central claim requires deeper reasoning. Honor an explicit choice. Check available models if a selection fails. For a model comparison requested by the author, preserve the named conditions.
-- **Prepare the actual task.** Start from the newest author-controlled text, including comments, manual edits and protected wording. State the section's job, the permitted change, the necessary neighboring text, and the relevant evidence with comparison conditions. Give the worker only the intended files or excerpts and a candidate destination. Use an allowed workspace or stage the authorized materials in it. An existing test workspace is not a reason to expose an entire research directory.
-- **Select the workspace and conversation.** Run each task in the manuscript's authorized workspace. For background jobs, the local bridge launcher omits `--new-project` so fresh conversations use the default CLI project without adding staging directories to the Desktop sidebar. Other installations need equivalent launch behavior for this to hold. Continue the active writer for revisions of the same assignment. Start a fresh conversation for a different task or an independent review. Honor a requested named project through a launch path that supports explicit project selection.
-- **Dispatch the task.** Use the registered bridge's `create_worker` and `dispatch_task`. Ask the implementer to produce the candidate. For independent review, give the fresh reviewer the candidate, direct evidence and review question. Leave prior critiques and the writer's defense out of the first pass. Use review copies when the tester role provides advisory restrictions only. Describe a fresh review by the same model as a separate-context opinion, and report who reviewed what.
-- **Assign executable checks to Codex.** In both the dispatch prompt and any attached brief, give the writer the output contract (such as section keys, order and length limits) and ask it to save with workspace file tools and report the path. Codex runs the required parser, count or document checks against the saved artifact. If the author specifically assigns a command to Gemini, use the permissions authorized for that task. If a worker command is denied, preserve the failed job status, inspect any candidate already saved and run the outstanding check locally. Request a targeted correction only for an actual defect. A review-only assignment returns its findings in the reply.
-- **Handle author feedback.** An instruction to revise covers the indicated edit and its verification. An invitation to discuss calls for an assessment. Carry forward author decisions and distinguish them from an editor's suggestions. Ask the author only for a consequential unresolved choice under the existing Claim Decision rule. The writer may offer a short, evidence-linked dissent in its handoff when it affects interpretation.
-- **Verify and report in Codex.** Compare the actual candidate with the author's latest controlled text, instructions and direct evidence. If the author edited the manuscript during delegation, use their latest text and decisions when integrating. The bridge can omit successful writes from its changed-file list. Send specific outstanding findings to the same writer with `send_followup`, verify the result, then close the worker. Link the delivered file and summarize material changes with locations. State significant unincorporated suggestions and any author decisions or incomplete checks. For review-only work, provide findings and their supporting evidence. The author can request `agy --conversation <id>`, Desktop import or a transcript for the source exchange. For Word files, use the existing document workflow and check affected live fields, equations and revisions in the final document.
+- **Set the brief.** Supply the section's purpose, its place in the argument,
+  the approved evidence and its limits, necessary neighboring text and
+  author decisions. Identify verified figure and table references. Keep
+  planned numbers out of prose unless placeholders are requested.
+  Let the writer choose the prose and paragraph structure
+  within scope. Preserve effective wording and the writer's voice. Do not
+  require the writer to imitate an outline sentence by sentence. Supply
+  permitted source locations for restricted literature and use the authorized
+  access route in Codex to resolve any remaining material gap.
+- **Use the writing workspace.** Share only permitted text, sources and
+  aggregates. Use an authorized manuscript workspace, not the research
+  pilot workspace. Refer the writer to `~/.gemini/config/skills/manuscript-revision/SKILL.md`
+  when installed. Include task-specific instructions directly, since the
+  Bridge may not expand skills. Honor an explicit project selection.
+- **Run the collaboration.** Refresh `list_models` and explicitly select
+  the available model in `create_worker`. Use an implementer for drafting
+  and a fresh tester for review. Send the brief with `dispatch_task`.
+  Request complete candidate prose in the reply by default. Only delegate
+  file writes to an explicitly assigned, permitted candidate path. Honor
+  manuscript length requirements without capping the worker's reply.
+  Recover truncated text from the same job. Flag any missing material.
+  Use `send_followup` for revisions. Close workers after integration and any
+  needed follow-up checks for this assignment.
+- **Integrate against sources.** Codex verifies the returned text, resolves
+  joins and substantive errors, and handles authorized file edits, counts,
+  live fields, equations and final rendering. If a tool is denied, check
+  what was produced and complete permitted checks locally. Inspect the actual
+  candidate even if the changed-file list is empty. If the author edited meanwhile,
+  merge against their latest version. Do not rewrite sound passages just
+  to match Codex's style.
+- **Review when useful.** For a separate reading, use a fresh Neon High
+  context with the exact candidate, author requirements and direct evidence.
+  Share relevant source pointers, withholding the writer's rationale and
+  prior verdicts. Identify a same-model reading in a separate context
+  accurately. Another model is optional. Distinguish author review, editorial verification and formal
+  research adoption. Route material findings to the editor responsible for
+  delivery. Verify accepted fixes in the actual text.
+- **Respect access and availability.** If delegation is unavailable or
+  materials cannot be shared, Codex may write within scope and should
+  disclose the change of writer. If the author requires that specific
+  writer or an independent review, keep that requirement open. Continue
+  unaffected work without changing services or weakening permissions.
+
+Direct Antigravity work follows its own `manuscript-revision` workflow.
+It needs no Codex session. When the work returns, reconcile the latest
+author-controlled files and outstanding comments before editing.
 
 ## Set the requested editorial role
 
@@ -28,7 +72,7 @@ Select the operation the user requests:
 
 One request may authorize more than one operation; carry out the named work without repeated approval. Keep prompt generation opt-in and infer neither external transfer nor manuscript integration from a prompt-only or assessment-only request.
 
-Use the user's chosen division of work. A useful option is for Codex to establish the logic, evidence presentation, outline, and draft, and for the selected editor to improve expression. Do not assert that a model is inherently a better writer or treat changing models as evidence of improved prose.
+Honor an explicit request for Codex to write, a different editor to contribute or a model comparison under named conditions. Judge the candidate by the actual prose and evidence.
 
 Distinguish language polishing from structural rewriting. State what the editor may change, which sections it owns, and the neighboring context it needs. Allow sentence and paragraph improvements within that scope; do not impose unchanged sentence shapes when natural rewriting is requested. A request to polish does not authorize changing the research question, results, interpretation, or evidence strength.
 

@@ -5,7 +5,7 @@ description: "Draft, translate, adapt, or refine academic manuscripts and manusc
 
 # Academic Paper Writing
 
-Write each reader-facing manuscript as a standalone submission. Use scientific names for methods, comparisons and outcomes throughout the text, displays and supplement, and keep internal run aliases, review labels, repository paths and revision history outside the paper.
+Write each reader-facing manuscript as a standalone submission. Use scientific names for methods, comparisons and outcomes throughout the text, displays and supplement, and keep internal run aliases, review labels, repository paths, revision history and nonpublic drafts (as prior literature, published baselines, or external justification) outside the paper.
 
 ## Work within the authorized evidence
 
@@ -16,6 +16,19 @@ Write each reader-facing manuscript as a standalone submission. Use scientific n
 
 In a governed project, follow the applicable `AGENTS.md`. Consult the relevant part of `docs/PROJECT_CORE.md` when the writing depends on approved direction or claim scope, and `docs/CURRENT_STAGE.md` when it depends on current research status or the identity of a result. Check the direct evidence for the affected claim. A wording edit that preserves meaning can proceed from the author's text and its immediate context. Apply the research workflow when both Skills are requested or the task is already governed by it. Reserve research audits, formal research promotion and evidence packets for an authorized research task.
 
+## Choose the manuscript owner
+
+For work assigned to Codex, own the argument, evidence checks, integration
+and final artifact. Follow the author's active division of work. Under an
+authorized Gemini writing arrangement, use [external drafting and review](references/external-polishing.md)
+for substantial prose. Handle small edits directly when useful. An assignment
+made directly in Antigravity stays there unless the author requests a transfer.
+
+When starting or resuming a paper, use the [existing writing basis](references/manuscript-basis.md#resume-from-research-or-author-review)
+where relevant. Start from the latest author-controlled text, including edits
+made by hand or in another application. Verify the evidence and actual figures, tables
+and revisions cited in the text. Do not require a new summary or a reconstruction of past research discussions.
+
 ## Route to the writing phase
 
 Route by the change in scientific meaning, even for a single sentence. For language alone, use the [shared prose standard and final comparison with the original](references/anti-overdefense.md#final-prose-audit) to preserve terms, numbers, comparator, conditions, citations and inference. A move from lower mean error to greater stability changes the claim and needs direct evidence of variability. Apply the substantive route only to the affected reasoning and its dependencies. Use the author's latest text, active decisions and requested deliverable. Return a rewritten prompt only when requested, preserving exact technical terms and distinctions.
@@ -24,7 +37,7 @@ After checking the available materials and context, ask a concise question only 
 
 Before substantive drafting or reorganization, read the applicable [section responsibilities](references/drafting.md#give-each-section-a-scientific-job), including for a short passage in any language.
 
-For a complete manuscript or substantial multi-section revision, read [references/manuscript-basis.md](references/manuscript-basis.md). Establish or reuse the field, study and article type, audience, and evidence roles before choosing the structure or writing exemplars, and maintain one local manuscript basis for reusable evidence, learning, and active author requirements. For bounded passage work, reuse the relevant sources and effective author decisions in the current task context or an existing note. A bounded edit, pure formatting or discussion does not require a new basis file.
+For a complete manuscript or substantial multi-section revision, read [references/manuscript-basis.md](references/manuscript-basis.md). Establish or reuse the field, study and article type, audience, and evidence roles before choosing the structure or writing exemplars; reuse suitable existing notes when sufficient, and create a local manuscript basis file only when cross-round reuse adds clear value. For bounded passage work, reuse the relevant sources and effective author decisions in the current task context or an existing note. A bounded edit, pure formatting or discussion does not require a new basis file.
 
 When the user explicitly borrows this Skill for a research proposal, reuse its evidence and prose principles while following the proposal's template and supplied exemplars. Adapt rhythm and emphasis to the research question, proposed mechanism and validation plan; distinguish established work from intended findings. Do not impose paper sections or turn internal feasibility checks into the proposal's narrative. This is a genre adjustment, not a separate workflow.
 
@@ -51,7 +64,7 @@ If the user asks to use Zotero, the source DOCX contains live Zotero citation fi
 
 When creating or substantially revising manuscript figures, read [references/scientific-figures.md](references/scientific-figures.md). Use ImageGen for non-evidentiary workflow, principle, mechanism, and method-overview illustrations; generate every result or evidence-bearing figure from authentic local data without a generative image model.
 
-For an external editorial handoff, returned candidate, or Gemini collaboration authorized for this author, read [external drafting and review](references/external-polishing.md). Codex may choose the model and delegate drafting, revision, translation, polishing, or reviewer-response drafting within that authorization. Match the requested outcome: a prompt, an opinion, an independent review, or a verified manuscript edit. Codex owns the evidence check and final integration.
+For an editorial handoff or returned candidate, follow [external drafting and review](references/external-polishing.md). Distinguish a request for a prompt, an opinion, a review or an integrated revision. A writing assignment alone does not activate research pilots.
 
 ## Escalate evidence-claim conflicts to the user
 
@@ -64,12 +77,12 @@ Wait only for that consequential decision while continuing unaffected work. Reus
 - For journal-specific optimization, obtain the target journal and article type. Verify current requirements from the official journal or publisher source and follow any user-provided template as the formatting authority.
 - For manuscript types governed by dedicated reporting frameworks—such as systematic or scoping reviews, meta-analyses, clinical or observational studies, diagnostic or prognostic studies, qualitative research, or animal studies—verify the applicable current reporting guidance before substantial drafting or revision. Treat systematic evidence synthesis as a distinct methodology rather than an ordinary narrative search, and never invent missing protocol, screening, registration, or risk-of-bias work.
 - Do not fabricate references or use secondary descriptions when a cited scientific claim requires the primary paper. Search snippets and bibliographic metadata cannot establish detailed method, comparison, or novelty claims. Preserve citation identities, live reference-manager fields, and unresolved citation placeholders explicitly.
-- Preserve source files by default, with an [in-place option for the final authorized revision after independent review](references/manuscript-quality-control.md#close-the-quality-gate). For a separate manuscript version, keep its main text, supplement and figure assets together in that version's directory with working relative links. Keep shared writing sources outside version directories. Follow the author's existing organization and explicit save or overwrite instructions.
+- Preserve source files by default, with [in-place delivery only when explicitly authorized](references/manuscript-quality-control.md#close-the-quality-gate). For a separate manuscript version, keep its main text, supplement and figure assets together in that version's directory with working relative links. Keep shared writing sources outside version directories. Follow the author's existing organization and explicit save or overwrite instructions.
 - Match human-readable supplementary material to the manuscript's editing and review format: DOCX with Word, native LaTeX with a LaTeX manuscript, and PDF when requested or required. Keep machine-readable data and code alongside it. Use HTML as the reader-facing supplement only when requested or required; browser accessibility alone does not determine the delivery format.
 - Classify each manuscript figure as conceptual/illustrative or result/evidence-bearing before choosing its production route. Do not use a generative image model for measured results, quantitative study-flow counts, exact plots, or any panel whose visual marks encode research evidence.
-- For a DOCX deliverable, use the installed document-authoring capability together with the academic-manuscript decisions in [references/docx-manuscript.md](references/docx-manuscript.md). Produce editable OMML, not equation images or Unicode pseudo-formulas. If visual rendering is unavailable, complete content and structural checks and deliver with that limitation; do not claim a visual pass. Visual verification blocks completion only when the user explicitly requires it.
+- For a DOCX deliverable, use the installed document-authoring capability together with the academic-manuscript decisions in [references/docx-manuscript.md](references/docx-manuscript.md); for academic manuscripts, the rendering scope and Microsoft Word preference in `docx-manuscript.md` take precedence over generic document-plugin defaults. Produce editable OMML, not equation images or Unicode pseudo-formulas. If visual rendering is unavailable, complete content and structural checks and deliver with that limitation; do not claim a visual pass. Visual verification blocks completion only when the user explicitly requires it.
 - For LaTeX output, retain native LaTeX mathematics; OMML applies only to Word-compatible output.
 
 ## Deliver only what the user needs
 
-Return the requested manuscript, section, revision, or response material and a concise description of material changes. A plan, revision note, structural count, or synchronized intermediate is not proof that a requested revision reached the final manuscript; verify the actual delivered artifact before claiming completion. For bounded or routine edits, do not pad delivery notes with formulaic self-check assurances or lists of unperformed work that the prose never claimed; when the task actually triggers literature or manuscript-quality gates or leaves a required check incomplete, state their status and verification mode plainly without calling provisional work complete. Do not add source inventories, repository identities, governance states, generic risk lists, literature-search logs, or internal Claim Decision notes to the reader-facing paper. Keep unresolved author decisions outside the manuscript unless the user requests visible placeholders.
+For writing requests, deliver the requested text or one integrated version for author review. For substantial changes, identify the affected passages and any consequential choices still open. Do not claim the author reviewed or accepted the draft until they do. A plan, revision note, structural count, or synchronized intermediate is not proof that a requested revision reached the final manuscript; verify the actual delivered artifact before claiming completion. For bounded or routine edits, do not pad delivery notes with formulaic self-check assurances or lists of unperformed work that the prose never claimed; when the task actually triggers literature or manuscript-quality gates or leaves a required check incomplete, state their status and verification mode plainly without calling provisional work complete. Do not add source inventories, repository identities, governance states, generic risk lists, literature-search logs, or internal Claim Decision notes to the reader-facing paper. Keep unresolved author decisions outside the manuscript unless the user requests visible placeholders.

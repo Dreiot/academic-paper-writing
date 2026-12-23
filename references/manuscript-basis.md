@@ -2,6 +2,25 @@
 
 Use this reference for a complete manuscript or substantive revision. Establish the writing context before selecting an outline or exemplars, and retain the reusable basis locally so later revisions do not reconstruct it from chat summaries. This is writing support within the authorized task, not a research audit or an additional approval stage.
 
+## Resume from research or author review
+
+For a new writing session, look for the designated note, one kept with the
+manuscript (`manuscript-basis.md` or `写作依据与文献学习.md`), or the project’s
+`docs/manuscript-basis.md`.
+Match the paper and version before reuse. If none fits, reconstruct what
+the task needs from the latest draft and available sources. A missing or
+stale note is no reason to ask the author to restate recoverable facts.
+
+Carry the supported contribution and nearest alternatives into the section
+plan. Link notation and derivations to the actual method, results to the
+comparison and selection history, and figures and tables to the claims they
+inform. Retain consequential counterevidence. Mark proposed choices and
+open issues. Verify that a planned table, figure or revision actually exists
+in the candidate before referring to it as present. Check for newer edits
+and comments, including direct Antigravity revisions. Keep the author's
+changes when merging and resolve any material conflict against the current instructions
+and sources. Reopen only the affected dependencies.
+
 ## Identify the writing context
 
 Infer from the manuscript, author instructions, study records, and suitable primary literature:
@@ -17,7 +36,7 @@ Keep the research question and the strength of its answer distinct. An inconclus
 
 ## Keep one reusable local file
 
-For the work covered by this reference, reuse a suitable existing manuscript note or evidence record; otherwise create one file in the manuscript or project's established writing/documentation folder, for example `manuscript-basis.md` or `写作依据与文献学习.md`. Use one basis per manuscript when a project contains multiple papers. Respect an explicit no-write request or supplied closed corpus; discussion, plans, pure formatting, and local copyediting alone do not authorize creating this record or expanding the search.
+For the work covered by this reference, reuse a suitable existing manuscript note or evidence record when sufficient; create one local file (for example `manuscript-basis.md` or `写作依据与文献学习.md`) only when cross-round reuse adds clear value. Use one basis per manuscript when a project contains multiple papers. Respect an explicit no-write request or supplied closed corpus; routine discussion, a preliminary outline, formatting or copyediting alone does not call for a new file or search. Reuse an authorized research-to-writing note as this same basis.
 
 Keep only information useful for current writing and later continuation. The following contents can share sections or tables; omit inapplicable fields rather than filling a fixed template:
 
@@ -37,8 +56,8 @@ For consequential rhetorical learning, retain the short chain **source location 
 
 ## Maintain the basis without duplicating authority
 
-Create or update the relevant entries during authorized writing; do not add a separate documentation phase. On continuation, read the current inputs and still-effective decisions, reuse valid source checks, and reopen only affected items when evidence, author intent, or the venue changes. Once a local passage-level request is verified in the saved manuscript, close it instead of carrying local structural or phrasing instructions forward as whole-paper rules; replace superseded working summaries with the effective position and a necessary reason or pointer, retaining important negative evidence and consequential decisions without accumulating a turn-by-turn diary.
+Create or update the relevant entries during an authorized transition to writing or during drafting; do not add a separate documentation phase. On continuation, read the current inputs and still-effective decisions, reuse valid source checks, and reopen only affected items when evidence, author intent, or the venue changes. Once a local passage-level request is verified in the saved manuscript, close it instead of carrying local structural or phrasing instructions forward as whole-paper rules; replace superseded working summaries with the effective position and a necessary reason or pointer, retaining important negative evidence and consequential decisions without accumulating a turn-by-turn diary.
 
-The file is a finding aid and writing record. Direct sources control facts, the latest author-designated manuscript controls the textual baseline, active author instructions control the requested revision, and existing project authorities control approved research scope and claims. Resolve a conflict from those sources rather than letting the note silently redefine them. Maintaining the file does not authorize experiments, new statistical analyses, claim promotion, Git operations, or new project authority files.
+Only the editor responsible for delivery updates this writing note. Distinguish a proposed candidate from the author's chosen baseline. The file is a finding aid and writing record. Direct sources control facts, the latest author-designated manuscript controls the textual baseline, active author instructions control the requested revision, and existing project authorities control approved research scope and claims. Resolve a conflict from those sources rather than letting the note silently redefine them. Maintaining the file does not authorize experiments, new statistical analyses, claim promotion, Git operations, or new project authority files.
 
 Keep the basis outside the reader-facing paper and supplement. Retain it locally; committing, uploading, or sharing it follows the user's authorization and project rules. Deliver the requested writing, identifying the basis location when useful rather than automatically appending its contents. Use the same file for [literature traceability](literature-and-rhetoric.md#keep-private-working-evidence), [author revision obligations](author-revision.md#keep-a-proportionate-revision-record), and [candidate integration](manuscript-quality-control.md#keep-one-authoritative-candidate); create separate records only when they serve a distinct necessary purpose.

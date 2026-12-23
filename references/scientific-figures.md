@@ -48,7 +48,7 @@ Unless the user, target journal, or supplied figure template specifies otherwise
 
 ## Generate conceptual figures with the latest built-in ImageGen model
 
-Use the built-in `image_gen` tool directly for workflows, principle diagrams, mechanism illustrations, and method-overview figures. For this academic-paper workflow, this user-selected route overrides the generic preference to construct a simple diagram directly in SVG or other code-native shapes. Use the built-in tool's current default and latest generally available model; do not pin a model version in this Skill. Name a model version only when the runtime confirms it. Do not switch to an API or CLI fallback, or deliberately select an older model, unless the user explicitly requests that route.
+Use the built-in `image_gen` tool (or the `image-generator` subagent in Antigravity) directly for workflows, principle diagrams, mechanism illustrations, and method-overview figures. For this academic-paper workflow, this user-selected route overrides the generic preference to construct a simple diagram directly in SVG or other code-native shapes. Use the built-in tool's current default and latest generally available model; do not pin a model version in this Skill. Name a model version only when the runtime confirms it. Do not switch to an API or CLI fallback, or deliberately select an older model, unless the user explicitly requests that route.
 
 For each conceptual figure:
 

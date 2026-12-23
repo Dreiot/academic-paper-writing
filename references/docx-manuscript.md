@@ -57,7 +57,7 @@ When inserting a figure, determine its intended single-column, double-column, or
 
 ## Render with the tool that matches the deliverable
 
-When Microsoft Word is available and the requested deliverable is a Word manuscript, use Word to open or export the final DOCX and inspect the resulting pages; Word is the primary fidelity check for its native format. Close Word documents and automation handles after export so temporary and final files are not left locked.
+When Microsoft Word is available and the requested deliverable is a Word manuscript, use Word to open or export the final DOCX and inspect the resulting pages; Word is the primary fidelity check for its native format (taking precedence over generic document-plugin LibreOffice defaults). Close Word documents and automation handles after export so temporary and final files are not left locked.
 
 Use the packaged LibreOffice renderer when it is available and useful as a fallback or cross-platform compatibility check. Do not require the user to install desktop LibreOffice solely to complete a Word manuscript when Word provides a verified render path. If both renderers are available, compare them only when cross-renderer portability materially affects delivery.
 
