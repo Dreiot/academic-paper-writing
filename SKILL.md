@@ -1,6 +1,6 @@
 ---
 name: academic-paper-writing
-description: "Draft, translate, adapt, or refine academic manuscripts and manuscript figures, including substantive author revisions, academic prose polishing, reviewer responses, and requested external-editor handoffs or candidate assessment. Do not use for standalone literature searches, general translation, routine proofreading alone, research discussion reports, or ordinary document formatting."
+description: "Plan or assess a paper's argument, sections, figures, tables and supplement, including discussion before drafting. Support manuscript evidence, mathematics, handoff and review. Draft, revise, translate or adapt academic manuscripts and reviewer replies when assigned. Skip general research discussion, standalone searches, general translation and routine formatting."
 ---
 
 # Academic Paper Writing
@@ -14,7 +14,7 @@ Write each reader-facing manuscript as a standalone submission. Use scientific n
 - Preserve scientific identifiers, exploratory origins, material negative or mixed evidence where it changes a conclusion, and conditions needed to interpret or reproduce the work. Distinguish established results, interpretation, hypotheses, and future work.
 - Work only on the requested manuscript or sections. Do not run experiments, change the method, submit externally, update project authority, commit, or push unless the user separately authorizes that work.
 
-In a governed project, follow the applicable `AGENTS.md`. Consult the relevant part of `docs/PROJECT_CORE.md` when the writing depends on approved direction or claim scope, and `docs/CURRENT_STAGE.md` when it depends on current research status or the identity of a result. Check the direct evidence for the affected claim. A wording edit that preserves meaning can proceed from the author's text and its immediate context. Apply the research workflow when both Skills are requested or the task is already governed by it. Reserve research audits, formal research promotion and evidence packets for an authorized research task.
+In a governed project, follow the applicable `AGENTS.md`. Consult the relevant part of `docs/PROJECT_CORE.md` when the writing depends on approved direction or claim scope, and `docs/CURRENT_STAGE.md` when it depends on current research status or the identity of a result. Check the direct evidence for the affected claim. A wording edit that preserves meaning can proceed from the author's text and its immediate context. Use `$codex-research-workflow` where requested or already governing the project. For mixed tasks, let it guide research design and evidence judgments and use this Skill for the paper's argument and presentation. Respect the user's sequence and conditions. Reserve research audits, formal research promotion and evidence packets for an authorized research task.
 
 ## Choose the manuscript owner
 
@@ -24,12 +24,18 @@ authorized Gemini writing arrangement, use [external drafting and review](refere
 for substantial prose. Handle small edits directly when useful. An assignment
 made directly in Antigravity stays there unless the author requests a transfer.
 
+Advice, discussion, status checks, prompts, stand-alone mathematics, a figure or a targeted check do not dispatch a writer. For Antigravity (AGY) advice on a plan, use a read-only consultation under `manuscript-revision`. Reuse the research consultation when appropriate. Planning alone needs no candidate or writing workspace. For AGY review of a manuscript, use a read-only reviewer.
+
 When starting or resuming a paper, use the [existing writing basis](references/manuscript-basis.md#resume-from-research-or-author-review)
 where relevant. Start from the latest author-controlled text, including edits
 made by hand or in another application. Verify the evidence and actual figures, tables
 and revisions cited in the text. Do not require a new summary or a reconstruction of past research discussions.
 
 ## Route to the writing phase
+
+Read only what the requested output needs.
+
+- **Planning the paper.** Start from the [readers, article type and venue](references/manuscript-basis.md#identify-the-writing-context). Use [comparable papers](references/literature-and-rhetoric.md#learn-how-strong-papers-construct-the-argument) where they inform a choice. Address only the editorial choices in question, such as [framing the contribution](references/drafting.md#establish-the-papers-spine) within the evidence, linking [sections](references/drafting.md#give-each-section-a-scientific-job), or deciding which findings belong in the text, displays or supplement. Keep material counterevidence with the claim it qualifies. For discussion alone, stop at advice. Do not draft, create files or figures, or start a full review.
 
 Route by the change in scientific meaning, even for a single sentence. For language alone, use the [shared prose standard and final comparison with the original](references/anti-overdefense.md#final-prose-audit) to preserve terms, numbers, comparator, conditions, citations and inference. A move from lower mean error to greater stability changes the claim and needs direct evidence of variability. Apply the substantive route only to the affected reasoning and its dependencies. Use the author's latest text, active decisions and requested deliverable. Return a rewritten prompt only when requested, preserving exact technical terms and distinctions.
 
